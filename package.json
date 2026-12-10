@@ -1,0 +1,14 @@
+{
+  "name": "abogado-del-diablo",
+  "version": "0.1.0",
+  "description": "Una skill para tu agente que ataca tu idea o tu spec antes de presentarla, desde tres personajes, y dice qué no responde tu documento.",
+  "license": "MIT",
+  "author": "Cardan School",
+  "homepage": "https://github.com/CardanSchool/abogado-del-diablo#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/CardanSchool/abogado-del-diablo.git" },
+  "keywords": ["product-management", "agent-skills", "skill", "claude-code", "agents-md", "devils-advocate", "no-dependencies"],
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
